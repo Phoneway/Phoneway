@@ -4,7 +4,7 @@
 
 ## **Phoneway Technical Institute**
 
-**Classic VIP open source Windows tools**
+**open source Windows tools**
 
 Native portable EXE apps for Windows 10 x64, Windows 11 x64, and later Windows. No installer and no administrator rights.
 
